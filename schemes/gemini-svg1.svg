@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" style="background:#fff;font-family:sans-serif">
+  
+  <g stroke="#111" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    
+    <path d="M50,120 L130,115 Q160,115 160,80 L190,80 Q190,115 230,115 L360,115 Q390,115 410,140 L510,140 L510,310 L410,310 Q390,340 360,340 L230,340 Q190,340 190,370 L160,370 Q160,340 130,340 L50,330 Z" stroke-width="2.5" />
+    
+    <path d="M135,70 L215,70 L205,80 L145,80 Z" fill="#f0f0f0" />
+    <path d="M135,380 L215,380 L205,370 L145,370 Z" fill="#f0f0f0" />
+    
+    <rect x="65" y="155" width="12" height="140" fill="#ddd" />
+    <line x1="35" y1="225" x2="170" y2="225" stroke-dasharray="10,4,2,4" stroke-width="1" />
+    
+    <rect x="240" y="155" width="190" height="30" fill="#e6e6e6" />
+    <rect x="430" y="150" width="55" height="150" fill="#f5f5f5" />
+    
+    <rect x="240" y="265" width="190" height="28" fill="#e6e6e6" />
+    
+    <rect x="200" y="140" width="22" height="65" fill="#ccc" />
+    <line x1="200" y1="150" x2="222" y2="150" /><line x1="200" y1="160" x2="222" y2="160" /><line x1="200" y1="170" x2="222" y2="170" /><line x1="200" y1="180" x2="222" y2="180" /><line x1="200" y1="190" x2="222" y2="190" />
+    <rect x="200" y="245" width="22" height="65" fill="#ccc" />
+    
+    <rect x="285" y="185" width="75" height="80" fill="#fff" />
+    <line x1="295" y1="185" x2="295" y2="265" /><line x1="305" y1="185" x2="305" y2="265" /><line x1="315" y1="185" x2="315" y2="265" />
+    <line x1="325" y1="185" x2="325" y2="265" /><line x1="335" y1="185" x2="335" y2="265" /><line x1="345" y1="185" x2="345" y2="265" />
+    
+    <circle cx="155" cy="295" r="26" fill="#eee" />
+    <circle cx="155" cy="295" r="16" fill="#fff" />
+    <path d="M120,285 L190,285 L220,305 L100,305 Z" fill="#ddd" />
+    
+    <rect x="115" y="175" width="35" height="75" fill="#f9f9f9" />
+    <rect x="165" y="150" width="20" height="125" fill="#e0e0e0" />
+  </g>
+
+  
+  <g transform="translate(500, 290)" stroke="#111" stroke-width="2" fill="none" stroke-linejoin="round">
+    
+    <rect x="20" y="40" width="200" height="18" fill="#eee" />
+    <rect x="20" y="190" width="200" height="18" fill="#eee" />
+    
+    <path d="M40,58 Q115,124 40,190 L200,190 Q125,124 200,58 Z" fill="#fff" />
+    
+    <path d="M65,92 A40,32 0 0,1 65,156 Z" fill="#d9d9d9" />
+    <path d="M175,92 A40,32 0 0,0 175,156 Z" fill="#d9d9d9" />
+    
+    <line x1="108" y1="124" x2="132" y2="124" stroke-width="3" />
+    
+    <path d="M65,105 L20,130 L28,136 L65,125" />
+    <path d="M175,105 L220,130 L212,136 L175,125" />
+    
+    <line x1="80" y1="22" x2="160" y2="22" stroke-width="1.5" />
+    <polygon points="160,22 148,17 148,27" fill="#111" />
+    <line x1="160" y1="226" x2="80" y2="226" stroke-width="1.5" />
+    <polygon points="80,226 92,221 92,231" fill="#111" />
+  </g>
+<g class="labels" font-family="Arial, Helvetica, sans-serif" fill="#111" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><text x="280.0" y="55.0" dy="0.35em" font-size="12.0">Картер</text><text x="130.0" y="138.0" dy="0.35em" font-size="12.0">Фрикционный диск</text><text x="325.0" y="135.0" dy="0.35em" font-size="12.0">Диафрагменная пружина</text><text x="460.0" y="125.0" dy="0.35em" font-size="12.0">Ведущая шестерня</text><text x="325.0" y="340.0" dy="0.35em" font-size="12.0">Шлицы вала</text><text x="155.0" y="410.0" dy="0.35em" font-size="12.0">Выжимной подшипник</text><text x="155.0" y="460.0" dy="0.35em" font-size="12.0">Вилка выключения</text><text x="620.0" y="280.0" dy="0.35em" font-size="12.0">Конические кольца трения</text><text x="620.0" y="540.0" dy="0.35em" font-size="12.0">Муфта синхронизатора</text></g></svg>

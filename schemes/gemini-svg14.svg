@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" style="background:#fff">
+  <g stroke="#111" stroke-width="2" fill="none">
+    
+    <g transform="translate(80,50)">
+      <path d="M0,0 L210,0 L210,260 L0,260 Z" fill="#fafafa" />
+      <path d="M30,0 L30,45 L75,45 L75,75 L105,75 L105,210 L130,210 L130,260" stroke-width="2.5" />
+      <line x1="105" y1="0" x2="105" y2="260" stroke-dasharray="10,4,2,4" stroke-width="1" />
+      <rect x="130" y="190" width="40" height="40" stroke-dasharray="5,3" />
+    </g>
+
+    
+    <g transform="translate(115,380)">
+      <circle cx="0" cy="0" r="52" fill="#f5f5f5" />
+      <circle cx="0" cy="0" r="42" fill="#fff" />
+      <circle cx="0" cy="0" r="14" />
+      <circle cx="0" cy="-22" r="4" /><circle cx="0" cy="22" r="4" />
+      <circle cx="-22" cy="0" r="4" /><circle cx="22" cy="0" r="4" />
+    </g>
+
+    
+    <g transform="translate(390,115)">
+      <circle cx="0" cy="0" r="54" fill="#f5f5f5" />
+      <circle cx="0" cy="0" r="12" fill="#fff" />
+      <path d="M0,-12 Q30,-20 45,-40 M12,0 Q20,30 40,45 M0,12 Q-30,20 -45,40 M-12,0 Q-20,-30 -40,-45" stroke-width="2.5" />
+    </g>
+
+    
+    <g transform="translate(390,250)">
+      <circle cx="0" cy="0" r="54" fill="#f5f5f5" />
+      <circle cx="0" cy="0" r="12" fill="#fff" />
+      <polygon points="0,-16 14,-48 -14,-48" fill="#fff" />
+      <polygon points="15,-5 45,-18 36,12" fill="#fff" />
+      <polygon points="9,13 30,42 2,48" fill="#fff" />
+      <polygon points="-9,13 -2,48 -30,42" fill="#fff" />
+      <polygon points="-15,-5 -36,12 -45,-18" fill="#fff" />
+    </g>
+
+    
+    <g transform="translate(390,385)">
+      <circle cx="0" cy="0" r="54" fill="#f5f5f5" />
+      <circle cx="0" cy="0" r="14" fill="#fff" />
+      <g stroke-width="1.5">
+        <line x1="0" y1="-14" x2="0" y2="-52" /><line x1="0" y1="14" x2="0" y2="52" />
+        <line x1="-14" y1="0" x2="-52" y2="0" /><line x1="14" y1="0" x2="52" y2="0" />
+        <line x1="10" y1="-10" x2="36" y2="-36" /><line x1="-10" y1="10" x2="-36" y2="36" />
+        <line x1="-10" y1="-10" x2="-36" y2="-36" /><line x1="10" y1="10" x2="36" y2="36" />
+      </g>
+    </g>
+  </g>
+<g class="labels" font-family="Arial, Helvetica, sans-serif" fill="#111" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><text x="185.0" y="40.0" dy="0.35em" font-size="12.0">Пневматическая шина (разрез)</text><text x="185.0" y="180.0" dy="0.35em" font-size="12.0">Обод колеса</text><text x="230.0" y="260.0" dy="0.35em" font-size="12.0">Отверстие под крепление</text><text x="115.0" y="315.0" dy="0.35em" font-size="12.0">Колесный диск</text><text x="115.0" y="358.0" dy="0.35em" font-size="12.0">Отверстия под болты</text><text x="115.0" y="380.0" dy="0.35em" font-size="12.0">Центральное отверстие под ступицу</text><text x="390.0" y="50.0" dy="0.35em" font-size="12.0">Диск с изогнутыми спицами</text><text x="390.0" y="185.0" dy="0.35em" font-size="12.0">Литой пятиспицевый диск</text><text x="390.0" y="320.0" dy="0.35em" font-size="12.0">Диск с прямыми спицами</text></g></svg>

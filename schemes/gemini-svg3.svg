@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" style="background:#fff">
+  <g stroke="#111" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    
+    <rect x="260" y="30" width="220" height="36" fill="#f5f5f5" />
+    <rect x="30" y="100" width="190" height="36" />
+    <rect x="275" y="100" width="190" height="36" />
+    <rect x="520" y="100" width="220" height="36" />
+    <line x1="370" y1="66" x2="370" y2="100" />
+    <line x1="125" y1="83" x2="630" y2="83" />
+    <line x1="125" y1="83" x2="125" y2="100" />
+    <line x1="630" y1="83" x2="630" y2="100" />
+
+    
+    <rect x="35" y="165" width="22" height="100" fill="#e6e6e6" />
+    <rect x="295" y="165" width="22" height="100" fill="#e6e6e6" />
+    <line x1="57" y1="230" x2="295" y2="230" stroke-width="3" />
+    <line x1="175" y1="215" x2="145" y2="305" stroke-width="3" />
+    <circle cx="195" cy="305" r="24" /><circle cx="195" cy="305" r="4" />
+    <line x1="195" y1="281" x2="195" y2="329" /><line x1="171" y1="305" x2="219" y2="305" />
+    <path d="M120,210 Q135,195 150,210 T180,210 T210,210" stroke-width="1.5" />
+
+    
+    <rect x="355" y="165" width="22" height="100" transform="rotate(10 366 215)" fill="#e6e6e6" />
+    <rect x="595" y="165" width="22" height="100" transform="rotate(10 606 215)" fill="#e6e6e6" />
+    <line x1="380" y1="225" x2="590" y2="225" stroke-width="3" />
+    <path d="M475,225 L485,290 L440,340 L455,395" stroke-width="3" />
+    <circle cx="465" cy="430" r="24" /><circle cx="465" cy="430" r="4" />
+    <line x1="465" y1="406" x2="465" y2="454" /><line x1="441" y1="430" x2="489" y2="430" />
+    
+    <line x1="535" y1="225" x2="535" y2="265" stroke-width="3" />
+    <line x1="520" y1="265" x2="550" y2="265" stroke-width="3" />
+
+    
+    <rect x="105" y="345" width="165" height="150" fill="#fafafa" />
+    <line x1="70" y1="380" x2="260" y2="380" stroke-width="4" />
+    <path d="M120,365 L130,395 L140,365 L150,395 L160,365 L170,395 L180,365 L190,395 L200,365 L210,395 L220,365 L230,395 L240,365" />
+    <circle cx="178" cy="458" r="28" fill="#eee" />
+    <circle cx="178" cy="458" r="14" fill="#fff" />
+    <line x1="270" y1="460" x2="325" y2="460" stroke-width="6" />
+    <circle cx="335" cy="460" r="14" fill="#eee" />
+  </g>
+<g class="labels" font-family="Arial, Helvetica, sans-serif" fill="#111" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><text x="370.0" y="20.0" dy="0.35em" font-size="12.0">Ходовая часть</text><text x="125.0" y="88.0" dy="0.35em" font-size="12.0">Рама</text><text x="370.0" y="88.0" dy="0.35em" font-size="12.0">Мосты</text><text x="630.0" y="88.0" dy="0.35em" font-size="12.0">Подвеска</text><text x="180.0" y="150.0" dy="0.35em" font-size="12.0">Зависимая подвеска</text><text x="480.0" y="150.0" dy="0.35em" font-size="12.0">Независимая подвеска</text><text x="250.0" y="185.0" dy="0.35em" font-size="12.0">Пружина</text><text x="250.0" y="255.0" dy="0.35em" font-size="12.0">Балка моста</text><text x="245.0" y="300.0" dy="0.35em" font-size="12.0">Колесо</text><text x="420.0" y="300.0" dy="0.35em" font-size="12.0">Стойка подвески</text><text x="590.0" y="265.0" dy="0.35em" font-size="12.0">Стабилизатор</text><text x="180.0" y="520.0" dy="0.35em" font-size="12.0">Рулевой механизм</text></g></svg>

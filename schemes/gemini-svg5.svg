@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" style="background:#fff">
+  
+  <g transform="translate(40,40)" stroke="#111" stroke-width="1.8" fill="none">
+    <rect x="0" y="35" width="140" height="50" fill="#fff9c4" />
+    <rect x="55" y="0" width="30" height="35" fill="#fff9c4" />
+    <line x1="0" y1="60" x2="140" y2="60" stroke-width="1" stroke-dasharray="6,3" />
+    <circle cx="70" cy="60" r="3" fill="#111" />
+    <path d="M70,8 L70,30 M64,24 L70,30 L76,24" stroke="#d84315" stroke-width="2" />
+  </g>
+
+  
+  <g transform="translate(180,290)" stroke="#111" stroke-width="2" fill="none">
+    <circle cx="0" cy="0" r="105" fill="#f8bbd0" fill-opacity="0.4" />
+    <circle cx="0" cy="0" r="95" fill="#fff" />
+    
+    <path d="M-20,-75 A78,78 0 0,0 -20,75" stroke="#00897b" stroke-width="16" stroke-linecap="round" />
+    <path d="M20,-75 A78,78 0 0,1 20,75" stroke="#00897b" stroke-width="16" stroke-linecap="round" />
+    
+    <circle cx="0" cy="0" r="28" fill="#eee" />
+    <circle cx="0" cy="0" r="14" fill="#fff" />
+    
+    <path d="M-45,-35 L-35,-45 L-25,-35 L-15,-45 L-5,-35 L5,-45 L15,-35 L25,-45 L35,-35 L45,-45" stroke-width="1.5" />
+  </g>
+
+  
+  <g transform="translate(380,80)" stroke="#111" stroke-width="2" fill="none">
+    
+    <path d="M50,120 L50,30 L280,30 L280,120" stroke-width="16" stroke="#fff59d" />
+    <path d="M42,120 L42,22 L288,22 L288,120 M58,120 L58,38 L272,38 L272,120" stroke="#111" stroke-width="1.5" />
+    
+    <rect x="0" y="120" width="90" height="75" fill="#fff59d" />
+    <rect x="240" y="120" width="90" height="75" fill="#fff59d" />
+    
+    <rect x="55" y="120" width="45" height="75" fill="#bbdefb" />
+    <rect x="230" y="120" width="45" height="75" fill="#bbdefb" />
+    
+    <rect x="105" y="100" width="22" height="115" fill="#f8bbd0" />
+    <rect x="203" y="100" width="22" height="115" fill="#f8bbd0" />
+    
+    <path d="M135,50 L165,50 L165,280 L65,280 L65,360 L85,360 L85,300 L185,300 L185,50 Z" fill="#cfd8dc" />
+    
+    <path d="M190,15 L140,15 M150,10 L140,15 L150,20" stroke="#d84315" stroke-width="2" />
+  </g>
+<g class="labels" font-family="Arial, Helvetica, sans-serif" fill="#111" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><text x="110.0" y="25.0" dy="0.35em" font-size="12.0">Педаль тормоза</text><text x="110.0" y="145.0" dy="0.35em" font-size="12.0">Главный цилиндр</text><text x="180.0" y="165.0" dy="0.35em" font-size="12.0">Тормозной барабан</text><text x="180.0" y="215.0" dy="0.35em" font-size="12.0">Стяжная пружина</text><text x="320.0" y="290.0" dy="0.35em" font-size="12.0">Ступица</text><text x="180.0" y="420.0" dy="0.35em" font-size="12.0">Тормозные колодки</text><text x="500.0" y="160.0" dy="0.35em" font-size="12.0">Тормозной цилиндр</text><text x="425.0" y="310.0" dy="0.35em" font-size="12.0">Колодки дискового тормоза</text><text x="650.0" y="315.0" dy="0.35em" font-size="12.0">Тормозной диск</text></g></svg>

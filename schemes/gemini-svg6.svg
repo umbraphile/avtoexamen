@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" style="background:#fff">
+  <g stroke="#111" stroke-width="2" fill="none" stroke-linejoin="round">
+    
+    <ellipse cx="110" cy="140" rx="34" ry="72" fill="#f0f0f0" />
+    <ellipse cx="110" cy="140" rx="22" ry="54" fill="#fff" />
+    
+    <path d="M210,75 C175,75 175,205 210,205" stroke-width="4" />
+    
+    <ellipse cx="320" cy="140" rx="34" ry="72" fill="#e6e6e6" />
+    <ellipse cx="320" cy="140" rx="18" ry="42" fill="#fff" />
+    <circle cx="320" cy="140" r="14" fill="#ddd" />
+    
+    <path d="M295,250 L295,270 L345,270 L345,250 L335,250 L335,260 L305,260 L305,250 Z" fill="#f5f5f5" />
+    <path d="M295,245 Q270,220 295,195" stroke-width="1.5" />
+    
+    <path d="M430,75 C395,75 395,205 430,205" stroke-width="4" />
+    
+    <ellipse cx="535" cy="140" rx="38" ry="78" fill="#eee" />
+    <ellipse cx="535" cy="140" rx="24" ry="58" fill="#fff" />
+    
+    <ellipse cx="660" cy="140" rx="34" ry="72" fill="#f0f0f0" />
+    <ellipse cx="660" cy="140" rx="22" ry="54" fill="#fff" />
+  </g>
+<g class="labels" font-family="Arial, Helvetica, sans-serif" fill="#111" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><text x="110.0" y="40.0" dy="0.35em" font-size="12.0">Колёсный диск</text><text x="210.0" y="40.0" dy="0.35em" font-size="12.0">Обод</text><text x="320.0" y="40.0" dy="0.35em" font-size="12.0">Ступица</text><text x="535.0" y="40.0" dy="0.35em" font-size="12.0">Шина</text><text x="660.0" y="40.0" dy="0.35em" font-size="12.0">Бездисковое колесо</text><text x="110.0" y="255.0" dy="0.35em" font-size="12.0">Посадочный борт</text><text x="430.0" y="240.0" dy="0.35em" font-size="12.0">Профиль обода</text><text x="320.0" y="295.0" dy="0.35em" font-size="12.0">Замок обода</text></g></svg>

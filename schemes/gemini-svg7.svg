@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" style="background:#fff">
+  <g stroke="#111" stroke-width="2" fill="none">
+    
+    <circle cx="150" cy="120" r="60" fill="#f5f5f5" />
+    <circle cx="150" cy="120" r="42" fill="#fff" />
+    <line x1="70" y1="120" x2="230" y2="120" stroke-width="1" stroke-dasharray="8,4" />
+    <line x1="150" y1="40" x2="150" y2="200" stroke-width="1" stroke-dasharray="8,4" />
+    <path d="M138,110 A15,15 0 1,1 162,130" stroke-width="2" />
+    <rect x="225" y="112" width="45" height="16" />
+
+    
+    <rect x="340" y="75" width="210" height="90" />
+    <path d="M365,75 Q410,120 365,165" />
+    <rect x="425" y="90" width="55" height="18" />
+    <rect x="470" y="112" width="55" height="18" />
+    <rect x="405" y="135" width="55" height="18" />
+
+    
+    <line x1="150" y1="230" x2="620" y2="230" />
+
+    
+    <path d="M150,295 L260,355 L360,290 L480,395 L560,310 L650,295" stroke-width="2.5" />
+    
+    <g fill="#fff">
+      <rect x="195" y="265" width="22" height="18" /><line x1="206" y1="283" x2="206" y2="320" /><circle cx="206" cy="323" r="4" />
+      <rect x="305" y="245" width="22" height="18" /><line x1="316" y1="263" x2="316" y2="305" /><circle cx="316" cy="308" r="4" />
+      <rect x="415" y="265" width="22" height="18" /><line x1="426" y1="283" x2="426" y2="338" /><circle cx="426" cy="341" r="4" />
+      <rect x="520" y="260" width="22" height="18" /><line x1="531" y1="278" x2="531" y2="328" /><circle cx="531" cy="331" r="4" />
+    </g>
+  </g>
+<g class="labels" font-family="Arial, Helvetica, sans-serif" fill="#111" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><text x="150.0" y="70.0" dy="0.35em" font-size="12.0">Корпус масляного насоса</text><text x="150.0" y="120.0" dy="0.35em" font-size="12.0">Ротор насоса</text><text x="248.0" y="120.0" dy="0.35em" font-size="12.0">Редукционный клапан</text><text x="445.0" y="65.0" dy="0.35em" font-size="12.0">Корпус масляного фильтра</text><text x="385.0" y="120.0" dy="0.35em" font-size="12.0">Фильтрующий элемент</text><text x="445.0" y="165.0" dy="0.35em" font-size="12.0">Перепускной клапан фильтра</text><text x="385.0" y="222.0" dy="0.35em" font-size="12.0">Главная масляная магистраль</text><text x="206.0" y="300.0" dy="0.35em" font-size="12.0">Масляный канал подшипника</text><text x="426.0" y="305.0" dy="0.35em" font-size="12.0">Подвод смазки к шатуну</text><text x="400.0" y="355.0" dy="0.35em" font-size="12.0">Коленчатый вал</text></g></svg>

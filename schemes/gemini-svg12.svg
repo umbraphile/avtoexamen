@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" style="background:#fff">
+  <g stroke="#111" stroke-width="2" fill="none" stroke-linejoin="round">
+    
+    <line x1="250" y1="40" x2="520" y2="40" />
+    <line x1="385" y1="40" x2="385" y2="65" />
+    <line x1="120" y1="65" x2="650" y2="65" />
+    <path d="M120,65 L120,90 M115,82 L120,90 L125,82" />
+    <path d="M310,65 L310,90 M305,82 L310,90 L315,82" />
+    <path d="M490,65 L490,90 M485,82 L490,90 L495,82" />
+    <path d="M650,65 L650,90 M645,82 L650,90 L655,82" />
+    <line x1="50" y1="115" x2="720" y2="115" stroke-dasharray="28,12" stroke-width="1.8" />
+
+    
+    <g transform="translate(85,155)">
+      <path d="M40,0 L0,40 L0,120 L40,160" />
+      <rect x="20" y="35" width="220" height="90" fill="#fafafa" />
+      <line x1="60" y1="35" x2="60" y2="125" />
+      <line x1="100" y1="35" x2="100" y2="125" />
+      <line x1="140" y1="35" x2="140" y2="125" />
+      <line x1="180" y1="35" x2="180" y2="125" />
+      <line x1="220" y1="35" x2="220" y2="125" />
+      <rect x="35" y="62" width="55" height="36" fill="#eee" />
+      
+      <path d="M95,145 L130,145 L130,160 L118,160 L118,215 L130,215 L130,230 L95,230 Z" fill="#e6e6e6" />
+    </g>
+
+    
+    <g transform="translate(420,170)">
+      <rect x="0" y="55" width="210" height="16" fill="#e6e6e6" />
+      <rect x="35" y="10" width="12" height="106" fill="#ddd" />
+      <rect x="80" y="10" width="12" height="106" fill="#ddd" />
+      <circle cx="135" cy="63" r="18" fill="#fff" />
+      <rect x="130" y="25" width="10" height="20" /><rect x="130" y="81" width="10" height="20" />
+      <circle cx="185" cy="63" r="18" fill="#fff" />
+      <rect x="180" y="25" width="10" height="20" /><rect x="180" y="81" width="10" height="20" />
+    </g>
+  </g>
+<g class="labels" font-family="Arial, Helvetica, sans-serif" fill="#111" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><text x="385.0" y="28.0" dy="0.35em" font-size="12.0">Ось привода / коленчатый вал</text><text x="385.0" y="75.0" dy="0.35em" font-size="12.0">Привод четырёх цилиндров</text><text x="385.0" y="115.0" dy="0.35em" font-size="12.0">Ось блока цилиндров</text><text x="95.0" y="170.0" dy="0.35em" font-size="12.0">Картер</text><text x="215.0" y="200.0" dy="0.35em" font-size="12.0">Блок цилиндров</text><text x="185.0" y="235.0" dy="0.35em" font-size="12.0">Гильзы цилиндров</text><text x="147.0" y="235.0" dy="0.35em" font-size="12.0">Поршень</text><text x="197.0" y="340.0" dy="0.35em" font-size="12.0">Шатун</text><text x="461.0" y="230.0" dy="0.35em" font-size="12.0">Щёки коленчатого вала</text><text x="580.0" y="233.0" dy="0.35em" font-size="12.0">Коренные и шатунные шейки</text></g></svg>

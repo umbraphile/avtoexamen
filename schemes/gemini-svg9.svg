@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" style="background:#fff">
+  <defs>
+    
+    <path id="housing" d="M-48,-32 C-60,0 -60,0 -48,32 C-22,52 22,52 48,32 C60,0 60,0 48,-32 C22,-52 -22,-52 -48,-32 Z" stroke="#111" stroke-width="2" fill="#fff" />
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#333" />
+    </marker>
+  </defs>
+
+  
+  <g transform="translate(400,115)">
+    <use href="#housing" />
+    <path d="M-48,-32 Q-22,-52 10,-48 L-30,10 Z" fill="#90caf9" opacity="0.8" />
+    <polygon points="0,-42 40,20 -35,20" fill="#e0e0e0" stroke="#111" stroke-width="2" />
+    <circle cx="0" cy="0" r="18" fill="#fff" stroke="#111" stroke-width="2" />
+    <circle cx="0" cy="0" r="8" fill="#ccc" stroke="#111" stroke-width="1.5" />
+  </g>
+
+  
+  <g transform="translate(600,280)">
+    <use href="#housing" />
+    <path d="M48,-32 C60,0 60,0 48,32 L25,0 Z" fill="#a5d6a7" opacity="0.8" />
+    <polygon points="35,-30 35,30 -35,0" fill="#e0e0e0" stroke="#111" stroke-width="2" />
+    <circle cx="0" cy="0" r="18" fill="#fff" stroke="#111" stroke-width="2" />
+    <circle cx="0" cy="0" r="8" fill="#ccc" stroke="#111" stroke-width="1.5" />
+  </g>
+
+  
+  <g transform="translate(400,445)">
+    <use href="#housing" />
+    <path d="M48,32 C22,52 -10,50 10,15 Z" fill="#ef9a9a" opacity="0.8" />
+    <polygon points="0,42 -40,-20 35,-20" fill="#e0e0e0" stroke="#111" stroke-width="2" />
+    <circle cx="0" cy="0" r="18" fill="#fff" stroke="#111" stroke-width="2" />
+    <circle cx="0" cy="0" r="8" fill="#ccc" stroke="#111" stroke-width="1.5" />
+  </g>
+
+  
+  <g transform="translate(200,280)">
+    <use href="#housing" />
+    <path d="M-48,32 C-22,52 10,52 -10,20 Z" fill="#fff59d" opacity="0.8" />
+    <polygon points="-35,30 -35,-30 35,0" fill="#e0e0e0" stroke="#111" stroke-width="2" />
+    <circle cx="0" cy="0" r="18" fill="#fff" stroke="#111" stroke-width="2" />
+    <circle cx="0" cy="0" r="8" fill="#ccc" stroke="#111" stroke-width="1.5" />
+  </g>
+
+  
+  <path d="M250,185 Q280,140 325,135" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#arr)" />
+  <path d="M475,135 Q520,140 550,185" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#arr)" />
+  <path d="M550,375 Q520,420 475,425" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#arr)" />
+  <path d="M325,425 Q280,420 250,375" fill="none" stroke="#333" stroke-width="2.5" marker-end="url(#arr)" />
+<g class="labels" font-family="Arial, Helvetica, sans-serif" fill="#111" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"><text x="400.0" y="60.0" dy="0.35em" font-size="12.0">Корпус (эпитрохоида) — впуск</text><text x="400.0" y="145.0" dy="0.35em" font-size="12.0">Ротор (треугольный)</text><text x="400.0" y="115.0" dy="0.35em" font-size="12.0">Эксцентриковый вал</text><text x="600.0" y="225.0" dy="0.35em" font-size="12.0">Такт сжатия</text><text x="600.0" y="280.0" dy="0.35em" font-size="12.0">Ротор и выходной вал</text><text x="400.0" y="495.0" dy="0.35em" font-size="12.0">Такт сгорания и расширения</text><text x="200.0" y="330.0" dy="0.35em" font-size="12.0">Такт выпуска</text><text x="290.0" y="155.0" dy="0.35em" font-size="12.0">Направление вращения</text><text x="510.0" y="155.0" dy="0.35em" font-size="12.0">Направление вращения</text></g></svg>
